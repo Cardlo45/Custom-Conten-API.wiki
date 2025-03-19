@@ -36,7 +36,7 @@ Setter: public, Sets `itemMeta.displayName`
 
 ## lore
 The Description of the Item.\
-Type: [List\<String\>](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/List.html)\
+Type: [List](https://kotlinlang.org/docs/collections-overview.html#list)\<[String](https://kotlinlang.org/docs/strings.html)\>\
 Getter: public, Returns `itemMeta.lore`\
 Setter: public, Sets `itemMeta.lore`
 
