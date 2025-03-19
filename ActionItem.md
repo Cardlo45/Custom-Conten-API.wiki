@@ -18,6 +18,36 @@ Setter: private
 ### CustomItem()
 This Constructor only registers the ActionItem in [CustomContentAPI.itemList](https://github.com/Cardlo45/Custom-Conten-API/wiki/CustomContentAPI#itemList)
 
+## giveItem(Player player)
+Give this item to the Player.\
+player: [org.bukkit.entity.Player](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Player.html)
+
+## updateItem(Player player)
+Update this item in the inventory of the Player.\
+player: [org.bukkit.entity.Player](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Player.html)
+
+## CanLeftClick(PlayerInteractEvent e)
+Can the Player use the LeftClick Functionality of the Item.\
+abstract\
+e: [org.bukkit.event.player.PlayerInteractEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerInteractEvent.html)\
+return: [boolean](https://kotlinlang.org/docs/booleans.html)
+
+## OnLeftClick(PlayerInteractEvent e)
+The Action of the LeftClick.\
+abstract\
+e: [org.bukkit.event.player.PlayerInteractEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerInteractEvent.html)
+
+## CanRightClick(PlayerInteractEvent e)
+Can the Player use the RightClick Functionality of the Item.\
+abstract\
+e: [org.bukkit.event.player.PlayerInteractEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerInteractEvent.html)\
+return: [boolean](https://kotlinlang.org/docs/booleans.html)
+
+## OnLeftClick(PlayerInteractEvent e)
+The Action of the LeftClick.\
+abstract\
+e: [org.bukkit.event.player.PlayerInteractEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerInteractEvent.html)
+
 # Examples
 ## Java
 <details>
