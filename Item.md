@@ -1,4 +1,3 @@
-# Item
 Item is mostly just a wrapper for ItemStack and ItemMeta allowing easier editing of Items.
 
 # Package
