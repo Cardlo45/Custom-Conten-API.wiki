@@ -16,4 +16,4 @@ Setter: private
 ## Constructors
 
 ### CustomItem()
-This Constructor only registers the Action Item in [CustomContentAPI.itemList](https://github.com/Cardlo45/Custom-Conten-API/wiki/CustomContentAPI#itemList)
+This Constructor only registers the ActionItem in [CustomContentAPI.itemList](https://github.com/Cardlo45/Custom-Conten-API/wiki/CustomContentAPI#itemList)
