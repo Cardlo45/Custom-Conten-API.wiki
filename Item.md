@@ -40,7 +40,7 @@ Type: [List\<String\>](https://docs.oracle.com/en/java/javase/21/docs/api/java.b
 Getter: public, Returns `itemMeta.lore`\
 Setter: public, Sets `itemMeta.lore`
 
-# Methods:
+# Methods
 
 ## Constructors
 
