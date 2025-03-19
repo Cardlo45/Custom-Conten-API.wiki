@@ -18,9 +18,9 @@ Setter: private
 ### CustomItem()
 This Constructor only registers the ActionItem in [CustomContentAPI.itemList](https://github.com/Cardlo45/Custom-Conten-API/wiki/CustomContentAPI#itemList)
 
-# Examples:
+# Examples
 <details>
-<summary>Java</summary>
+<summary>## Java</summary>
 
 ```java
 
@@ -94,7 +94,7 @@ public class ExampleItem extends ActionItem {
 ```
 </details>
 <details>
-<summary>Kotlin</summary>
+<summary>## Kotlin</summary>
 
 ```kotlin
 import carslo.mods.custom_content_api.ItemSystem.ActionItem;
