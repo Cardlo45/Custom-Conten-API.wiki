@@ -9,8 +9,8 @@ package carslo.mods.custom_content_api
 A list of ActionItems.\
 Type:[List](https://kotlinlang.org/docs/collections-overview.html#list)\<[ActionItem](https://github.com/Cardlo45/Custom-Conten-API/wiki/ActionItem)\>\
 Getter: public\
-Setter: private
+Setter: internal
 ## uiList
 Type:[List](https://kotlinlang.org/docs/collections-overview.html#list)\<[ActionItem](https://github.com/Cardlo45/Custom-Conten-API/wiki/PersitentUI)\>\
 Getter: public\
-Setter: private
+Setter: internal
