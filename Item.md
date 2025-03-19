@@ -1,20 +1,37 @@
 # `Item`
 `Item` is mostly just a wrapper for `ItemStack` and `ItemMeta` allowing easier editing of Items.
 
-Package: `carslo.mods.custom_content_api.ItemSystem`
+# Package
+`carslo.mods.custom_content_api.ItemSystem`
 
-Properties:
-- `itemStack`: The Item.
-  - type: `org.bukkit.inventory.ItemStack`
-  - public get, private set
-- `itemMeta`
-  - type: `org.bukkit.inventory.meta.ItemMeta`
-  - public get, protected set
-    - get: Returns the `ItemMeta` of `Item.itemStack`
-- `persistentDataContainer`
-  - type: `org.bukkit.persistence.PersistentDataContainer`
-  - public get
-    - get: Returns the `PersistentDataContainer` of `Item.itemStack.ItemMeta`
+# Properties
+
+## `itemStack`
+The Item use for editing.\
+Type: [org.bukkit.inventory.ItemStack](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemStack.html)\
+Getter: public\
+Setter: private
+
+## `itemMeta`
+The `ItemMeta` of `Item.itemStack`\
+Type: [org.bukkit.inventory.meta.ItemMeta](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/meta/ItemMeta.html)\
+Getter: public, returns the `ItemMeta` of `Item.itemStack`\
+Setter: protected, Sets the `ItemMeta` of `Item.itemStack`
+
+## `persistentDataContainer`
+The `PersistentDataContainer` of [Item.itemStack](#itemStack)\
+Type: [org.bukkit.persistence.PersistentDataContainer](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/persistence/PersistentDataContainer.html)\
+Getter: public, Returns the `PersistentDataContainer` of `Item.itemStack.itemMeta`
+
+## `type`
+TEXT\
+Type: [TYPE](LINK)\
+
+## `displayName`
+
+## `lore`
+
+
 - `type`
   - type: `org.bukkit.Material`
   - public get, public set
@@ -31,7 +48,7 @@ Properties:
     - get: Returns the `Lore` of `Item.itemStack.ItemMeta`
     - set: Change the `Lore` of `Item.itemStack.ItemMeta`
 
-Methods:
+# Methods:
 - Item(`ItemStack`): Creates an Item via an ItemStack
   - parameters:
     - ItemStack (`org.bukkit.inventory.ItemStack`) The ItemStack to use.
