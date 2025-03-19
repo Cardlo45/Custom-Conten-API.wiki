@@ -16,3 +16,15 @@ The Version of the Item. Used to Updated Inventory Items in case of changes. Sav
 Type: [Int](https://kotlinlang.org/docs/numbers.html#integer-types)\
 Getter: public\
 Setter: public
+
+# Methods
+
+## Constructors
+
+### CustomItem(ItemStack item)
+Create an CustomItem with an ItemStack.\
+item: [org.bukkit.inventory.ItemStack](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemStack.html) The ItemStack to use.
+
+### CutomItem(Material item)
+Create an CustomItem with a Material.\
+item: [org.bukkit.Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/material/package-summary.html) The Material to use.
